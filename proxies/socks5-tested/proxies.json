@@ -1,70 +1,93 @@
 {
-  "generated_at": "2026-12-06T11:30:57Z",
+  "generated_at": "2026-12-06T19:59:25Z",
   "protocol": "socks5",
   "input": "proxies/socks5.txt",
-  "input_count": 1078,
+  "input_count": 1191,
   "timeout_seconds": 6.0,
-  "duration_seconds": 91.2,
+  "duration_seconds": 73.6,
   "sites": [
     {
       "name": "google",
       "url": "https://google.com",
-      "alive": 110
+      "alive": 118
     },
     {
       "name": "facebook",
       "url": "https://facebook.com",
-      "alive": 42
+      "alive": 50
     },
     {
       "name": "twitter",
       "url": "https://twitter.com",
-      "alive": 35
+      "alive": 34
     },
     {
       "name": "tiktok",
       "url": "https://tiktok.com",
-      "alive": 28
+      "alive": 31
     },
     {
       "name": "youtube",
       "url": "https://youtube.com",
-      "alive": 30
+      "alive": 31
     },
     {
       "name": "whatsapp",
       "url": "https://whatsapp.com",
-      "alive": 48
+      "alive": 56
     },
     {
       "name": "microsoft",
       "url": "https://microsoft.com",
-      "alive": 47
+      "alive": 55
     },
     {
       "name": "discord",
       "url": "https://discord.com",
-      "alive": 43
+      "alive": 52
     },
     {
       "name": "instagram",
       "url": "https://instagram.com",
-      "alive": 45
+      "alive": 53
     }
   ],
-  "count": 139,
+  "count": 158,
   "proxies": [
+    {
+      "address": "3.21.156.147:20303",
+      "ip": "3.21.156.147",
+      "port": 20303,
+      "anonymity": "unknown",
+      "sites": {
+        "whatsapp": 65,
+        "microsoft": 72,
+        "discord": 103,
+        "instagram": 73
+      }
+    },
     {
       "address": "3.21.247.154:4761",
       "ip": "3.21.247.154",
       "port": 4761,
       "anonymity": "unknown",
       "sites": {
-        "youtube": 272,
-        "whatsapp": 279,
-        "microsoft": 298,
-        "discord": 280,
-        "instagram": 272
+        "whatsapp": 147,
+        "microsoft": 64,
+        "discord": 67,
+        "instagram": 68
+      }
+    },
+    {
+      "address": "3.26.199.107:42984",
+      "ip": "3.26.199.107",
+      "port": 42984,
+      "anonymity": "unknown",
+      "sites": {
+        "whatsapp": 1003,
+        "microsoft": 993,
+        "discord": 1048,
+        "instagram": 1044
       }
     },
     {
@@ -73,10 +96,11 @@
       "port": 57240,
       "anonymity": "unknown",
       "sites": {
-        "whatsapp": 362,
-        "microsoft": 379,
-        "discord": 422,
-        "instagram": 394
+        "youtube": 108,
+        "whatsapp": 89,
+        "microsoft": 114,
+        "discord": 156,
+        "instagram": 90
       }
     },
     {
@@ -85,10 +109,11 @@
       "port": 11143,
       "anonymity": "unknown",
       "sites": {
-        "whatsapp": 204,
-        "microsoft": 421,
-        "discord": 212,
-        "instagram": 212
+        "youtube": 4047,
+        "whatsapp": 22,
+        "microsoft": 24,
+        "discord": 30,
+        "instagram": 51
       }
     },
     {
@@ -97,10 +122,15 @@
       "port": 1080,
       "anonymity": "elite",
       "sites": {
-        "google": 2918,
-        "facebook": 3059,
-        "twitter": 2035,
-        "tiktok": 11318
+        "google": 7183,
+        "facebook": 14655,
+        "twitter": 2839,
+        "tiktok": 9424,
+        "youtube": 4676,
+        "whatsapp": 4593,
+        "microsoft": 3865,
+        "discord": 2076,
+        "instagram": 4873
       }
     },
     {
@@ -109,15 +139,15 @@
       "port": 1080,
       "anonymity": "elite",
       "sites": {
-        "google": 3606,
-        "facebook": 4097,
-        "twitter": 3026,
-        "tiktok": 3271,
-        "youtube": 2900,
-        "whatsapp": 2431,
-        "microsoft": 2082,
-        "discord": 1387,
-        "instagram": 4013
+        "google": 2119,
+        "facebook": 2314,
+        "twitter": 1976,
+        "tiktok": 2917,
+        "youtube": 2112,
+        "whatsapp": 2480,
+        "microsoft": 1499,
+        "discord": 724,
+        "instagram": 2291
       }
     },
     {
@@ -126,41 +156,27 @@
       "port": 1080,
       "anonymity": "elite",
       "sites": {
-        "google": 2773,
-        "facebook": 2355,
-        "twitter": 1722,
-        "tiktok": 2531,
-        "youtube": 1560,
-        "whatsapp": 1918,
-        "microsoft": 3345,
-        "discord": 792,
-        "instagram": 2168
+        "google": 1447,
+        "facebook": 6607,
+        "twitter": 2451,
+        "tiktok": 4053,
+        "youtube": 2148,
+        "whatsapp": 1503,
+        "microsoft": 1007,
+        "discord": 640,
+        "instagram": 1466
       }
     },
     {
-      "address": "5.255.123.162:1080",
-      "ip": "5.255.123.162",
-      "port": 1080,
-      "anonymity": "elite",
-      "sites": {
-        "google": 2777,
-        "facebook": 1942,
-        "twitter": 5875,
-        "tiktok": 2912
-      }
-    },
-    {
-      "address": "13.215.184.250:32485",
-      "ip": "13.215.184.250",
-      "port": 32485,
+      "address": "13.245.161.189:5712",
+      "ip": "13.245.161.189",
+      "port": 5712,
       "anonymity": "unknown",
       "sites": {
-        "tiktok": 3644,
-        "youtube": 993,
-        "whatsapp": 1010,
-        "microsoft": 1027,
-        "discord": 990,
-        "instagram": 1060
+        "whatsapp": 1365,
+        "microsoft": 1132,
+        "discord": 1189,
+        "instagram": 1221
       }
     },
     {
@@ -169,24 +185,58 @@
       "port": 8182,
       "anonymity": "unknown",
       "sites": {
-        "facebook": 6135,
-        "youtube": 1221,
-        "whatsapp": 1218,
-        "microsoft": 1209,
-        "discord": 1241,
-        "instagram": 1245
+        "youtube": 1185,
+        "whatsapp": 1126,
+        "microsoft": 1126,
+        "instagram": 1134
       }
     },
     {
-      "address": "15.217.214.40:2648",
-      "ip": "15.217.214.40",
-      "port": 2648,
+      "address": "15.152.38.117:3639",
+      "ip": "15.152.38.117",
+      "port": 3639,
       "anonymity": "unknown",
       "sites": {
-        "whatsapp": 658,
-        "microsoft": 662,
-        "discord": 668,
-        "instagram": 661
+        "whatsapp": 811,
+        "microsoft": 816,
+        "discord": 821,
+        "instagram": 804
+      }
+    },
+    {
+      "address": "16.18.22.211:42187",
+      "ip": "16.18.22.211",
+      "port": 42187,
+      "anonymity": "unknown",
+      "sites": {
+        "whatsapp": 466,
+        "microsoft": 523,
+        "discord": 503,
+        "instagram": 468
+      }
+    },
+    {
+      "address": "16.51.5.77:28334",
+      "ip": "16.51.5.77",
+      "port": 28334,
+      "anonymity": "unknown",
+      "sites": {
+        "whatsapp": 1144,
+        "microsoft": 1170,
+        "discord": 1223,
+        "instagram": 1152
+      }
+    },
+    {
+      "address": "16.51.53.116:37101",
+      "ip": "16.51.53.116",
+      "port": 37101,
+      "anonymity": "unknown",
+      "sites": {
+        "whatsapp": 1132,
+        "microsoft": 1168,
+        "discord": 1119,
+        "instagram": 1140
       }
     },
     {
@@ -195,10 +245,22 @@
       "port": 5837,
       "anonymity": "unknown",
       "sites": {
-        "whatsapp": 358,
-        "microsoft": 354,
-        "discord": 365,
-        "instagram": 359
+        "whatsapp": 295,
+        "microsoft": 277,
+        "discord": 279,
+        "instagram": 267
+      }
+    },
+    {
+      "address": "16.176.232.186:29264",
+      "ip": "16.176.232.186",
+      "port": 29264,
+      "anonymity": "unknown",
+      "sites": {
+        "whatsapp": 1064,
+        "microsoft": 1087,
+        "discord": 1145,
+        "instagram": 1075
       }
     },
     {
@@ -207,10 +269,34 @@
       "port": 23407,
       "anonymity": "unknown",
       "sites": {
-        "whatsapp": 195,
-        "microsoft": 194,
-        "discord": 246,
-        "instagram": 264
+        "whatsapp": 310,
+        "microsoft": 296,
+        "discord": 295,
+        "instagram": 301
+      }
+    },
+    {
+      "address": "18.163.182.106:55345",
+      "ip": "18.163.182.106",
+      "port": 55345,
+      "anonymity": "unknown",
+      "sites": {
+        "whatsapp": 1111,
+        "microsoft": 1020,
+        "discord": 1155,
+        "instagram": 1110
+      }
+    },
+    {
+      "address": "18.166.56.240:10053",
+      "ip": "18.166.56.240",
+      "port": 10053,
+      "anonymity": "unknown",
+      "sites": {
+        "youtube": 1583,
+        "whatsapp": 1653,
+        "microsoft": 3031,
+        "instagram": 3040
       }
     },
     {
@@ -219,11 +305,25 @@
       "port": 21005,
       "anonymity": "unknown",
       "sites": {
-        "youtube": 4326,
-        "whatsapp": 604,
-        "microsoft": 605,
-        "discord": 595,
-        "instagram": 610
+        "google": 6391,
+        "tiktok": 1456,
+        "youtube": 402,
+        "whatsapp": 386,
+        "microsoft": 399,
+        "discord": 387,
+        "instagram": 403
+      }
+    },
+    {
+      "address": "18.175.170.244:53508",
+      "ip": "18.175.170.244",
+      "port": 53508,
+      "anonymity": "unknown",
+      "sites": {
+        "whatsapp": 395,
+        "microsoft": 410,
+        "discord": 398,
+        "instagram": 384
       }
     },
     {
@@ -232,11 +332,12 @@
       "port": 58119,
       "anonymity": "unknown",
       "sites": {
-        "google": 756,
-        "whatsapp": 561,
-        "microsoft": 349,
-        "discord": 481,
-        "instagram": 307
+        "tiktok": 1148,
+        "youtube": 65,
+        "whatsapp": 102,
+        "microsoft": 128,
+        "discord": 145,
+        "instagram": 1169
       }
     },
     {
@@ -245,12 +346,10 @@
       "port": 8158,
       "anonymity": "unknown",
       "sites": {
-        "google": 1407,
-        "youtube": 269,
-        "whatsapp": 278,
-        "microsoft": 268,
-        "discord": 279,
-        "instagram": 270
+        "whatsapp": 68,
+        "microsoft": 64,
+        "discord": 74,
+        "instagram": 88
       }
     },
     {
@@ -259,11 +358,10 @@
       "port": 27161,
       "anonymity": "unknown",
       "sites": {
-        "youtube": 220,
-        "whatsapp": 243,
-        "microsoft": 235,
-        "discord": 242,
-        "instagram": 234
+        "whatsapp": 68,
+        "microsoft": 103,
+        "discord": 74,
+        "instagram": 68
       }
     },
     {
@@ -272,10 +370,22 @@
       "port": 10366,
       "anonymity": "unknown",
       "sites": {
-        "whatsapp": 239,
-        "microsoft": 230,
-        "discord": 231,
-        "instagram": 232
+        "youtube": 79,
+        "whatsapp": 81,
+        "microsoft": 79,
+        "discord": 59,
+        "instagram": 70
+      }
+    },
+    {
+      "address": "23.141.116.9:9000",
+      "ip": "23.141.116.9",
+      "port": 9000,
+      "anonymity": "unknown",
+      "sites": {
+        "google": 8602,
+        "facebook": 12138,
+        "twitter": 7257
       }
     },
     {
@@ -284,21 +394,16 @@
       "port": 4145,
       "anonymity": "elite",
       "sites": {
-        "google": 3024
+        "google": 2333
       }
     },
     {
-      "address": "31.77.105.154:1080",
-      "ip": "31.77.105.154",
-      "port": 1080,
-      "anonymity": "elite",
+      "address": "24.249.199.12:4145",
+      "ip": "24.249.199.12",
+      "port": 4145,
+      "anonymity": "unknown",
       "sites": {
-        "google": 2032,
-        "facebook": 2687,
-        "twitter": 1920,
-        "tiktok": 2250,
-        "youtube": 1761,
-        "whatsapp": 9810
+        "google": 2224
       }
     },
     {
@@ -307,11 +412,10 @@
       "port": 12662,
       "anonymity": "unknown",
       "sites": {
-        "google": 2128,
-        "whatsapp": 315,
-        "microsoft": 388,
-        "discord": 352,
-        "instagram": 265
+        "whatsapp": 101,
+        "microsoft": 74,
+        "discord": 58,
+        "instagram": 64
       }
     },
     {
@@ -320,11 +424,11 @@
       "port": 34889,
       "anonymity": "unknown",
       "sites": {
-        "youtube": 5726,
-        "whatsapp": 375,
-        "microsoft": 569,
-        "discord": 392,
-        "instagram": 307
+        "youtube": 1466,
+        "whatsapp": 912,
+        "microsoft": 1068,
+        "discord": 571,
+        "instagram": 650
       }
     },
     {
@@ -333,11 +437,12 @@
       "port": 4091,
       "anonymity": "unknown",
       "sites": {
-        "google": 2746,
-        "whatsapp": 242,
-        "microsoft": 253,
-        "discord": 223,
-        "instagram": 219
+        "google": 2399,
+        "youtube": 18,
+        "whatsapp": 23,
+        "microsoft": 16,
+        "discord": 16,
+        "instagram": 18
       }
     },
     {
@@ -346,18 +451,10 @@
       "port": 14185,
       "anonymity": "unknown",
       "sites": {
-        "whatsapp": 689,
-        "microsoft": 692,
-        "instagram": 653
-      }
-    },
-    {
-      "address": "37.18.73.60:5566",
-      "ip": "37.18.73.60",
-      "port": 5566,
-      "anonymity": "unknown",
-      "sites": {
-        "google": 4589
+        "whatsapp": 767,
+        "microsoft": 754,
+        "discord": 757,
+        "instagram": 764
       }
     },
     {
@@ -366,11 +463,29 @@
       "port": 9651,
       "anonymity": "unknown",
       "sites": {
-        "youtube": 3158,
-        "whatsapp": 402,
-        "microsoft": 377,
-        "discord": 418,
-        "instagram": 382
+        "tiktok": 1012,
+        "youtube": 256,
+        "whatsapp": 260,
+        "microsoft": 267,
+        "discord": 256,
+        "instagram": 259
+      }
+    },
+    {
+      "address": "43.108.84.178:1080",
+      "ip": "43.108.84.178",
+      "port": 1080,
+      "anonymity": "anonymous",
+      "sites": {
+        "google": 2627,
+        "facebook": 3253,
+        "twitter": 2545,
+        "tiktok": 2049,
+        "youtube": 2553,
+        "whatsapp": 3229,
+        "microsoft": 1923,
+        "discord": 1254,
+        "instagram": 3023
       }
     },
     {
@@ -379,10 +494,10 @@
       "port": 3400,
       "anonymity": "unknown",
       "sites": {
-        "whatsapp": 898,
-        "microsoft": 893,
-        "discord": 890,
-        "instagram": 994
+        "whatsapp": 971,
+        "microsoft": 1066,
+        "discord": 1731,
+        "instagram": 1060
       }
     },
     {
@@ -391,11 +506,19 @@
       "port": 44580,
       "anonymity": "unknown",
       "sites": {
-        "youtube": 676,
-        "whatsapp": 650,
-        "microsoft": 644,
-        "discord": 647,
-        "instagram": 644
+        "whatsapp": 766,
+        "microsoft": 765,
+        "discord": 759,
+        "instagram": 754
+      }
+    },
+    {
+      "address": "43.250.173.32:1080",
+      "ip": "43.250.173.32",
+      "port": 1080,
+      "anonymity": "unknown",
+      "sites": {
+        "google": 8495
       }
     },
     {
@@ -404,10 +527,11 @@
       "port": 8097,
       "anonymity": "unknown",
       "sites": {
-        "whatsapp": 303,
-        "microsoft": 225,
-        "discord": 222,
-        "instagram": 211
+        "youtube": 11,
+        "whatsapp": 11,
+        "microsoft": 16,
+        "discord": 12,
+        "instagram": 12
       }
     },
     {
@@ -416,12 +540,26 @@
       "port": 7405,
       "anonymity": "unknown",
       "sites": {
-        "tiktok": 280,
-        "youtube": 275,
-        "whatsapp": 286,
-        "microsoft": 291,
-        "discord": 277,
-        "instagram": 272
+        "whatsapp": 292,
+        "microsoft": 380,
+        "discord": 339,
+        "instagram": 390
+      }
+    },
+    {
+      "address": "45.61.188.134:44499",
+      "ip": "45.61.188.134",
+      "port": 44499,
+      "anonymity": "elite",
+      "sites": {
+        "google": 1083,
+        "facebook": 835,
+        "twitter": 519,
+        "tiktok": 1016,
+        "youtube": 706,
+        "whatsapp": 624,
+        "microsoft": 900,
+        "discord": 420
       }
     },
     {
@@ -430,15 +568,25 @@
       "port": 1080,
       "anonymity": "elite",
       "sites": {
-        "google": 5896,
-        "facebook": 4399,
-        "twitter": 4171,
-        "tiktok": 7066,
-        "youtube": 4248,
-        "whatsapp": 5742,
-        "microsoft": 4058,
-        "discord": 2074,
-        "instagram": 5173
+        "google": 7187,
+        "facebook": 5761,
+        "twitter": 4268,
+        "tiktok": 6080,
+        "youtube": 4214,
+        "whatsapp": 4174,
+        "microsoft": 4273,
+        "discord": 2031,
+        "instagram": 4722
+      }
+    },
+    {
+      "address": "46.33.34.225:1080",
+      "ip": "46.33.34.225",
+      "port": 1080,
+      "anonymity": "elite",
+      "sites": {
+        "facebook": 8563,
+        "twitter": 8390
       }
     },
     {
@@ -447,33 +595,34 @@
       "port": 15288,
       "anonymity": "unknown",
       "sites": {
-        "youtube": 977,
-        "whatsapp": 1014,
-        "microsoft": 983,
-        "discord": 986,
-        "instagram": 1043
+        "google": 4124,
+        "youtube": 1155,
+        "whatsapp": 1104,
+        "microsoft": 1049,
+        "discord": 1117,
+        "instagram": 1118
       }
     },
     {
-      "address": "47.129.130.0:29088",
-      "ip": "47.129.130.0",
-      "port": 29088,
+      "address": "49.13.22.249:10809",
+      "ip": "49.13.22.249",
+      "port": 10809,
       "anonymity": "unknown",
       "sites": {
-        "youtube": 1029,
-        "whatsapp": 994,
-        "microsoft": 1141,
-        "discord": 992,
-        "instagram": 1383
+        "google": 3139,
+        "facebook": 3491
       }
     },
     {
-      "address": "49.13.22.249:10802",
-      "ip": "49.13.22.249",
-      "port": 10802,
-      "anonymity": "elite",
+      "address": "51.16.4.39:4097",
+      "ip": "51.16.4.39",
+      "port": 4097,
+      "anonymity": "unknown",
       "sites": {
-        "google": 9732
+        "whatsapp": 693,
+        "microsoft": 695,
+        "discord": 714,
+        "instagram": 735
       }
     },
     {
@@ -482,11 +631,12 @@
       "port": 17583,
       "anonymity": "unknown",
       "sites": {
-        "youtube": 877,
-        "whatsapp": 1138,
-        "microsoft": 871,
-        "discord": 873,
-        "instagram": 849
+        "tiktok": 2199,
+        "youtube": 697,
+        "whatsapp": 679,
+        "microsoft": 909,
+        "discord": 712,
+        "instagram": 709
       }
     },
     {
@@ -495,10 +645,12 @@
       "port": 649,
       "anonymity": "unknown",
       "sites": {
-        "youtube": 4358,
-        "whatsapp": 697,
-        "microsoft": 678,
-        "instagram": 682
+        "facebook": 5806,
+        "youtube": 511,
+        "whatsapp": 490,
+        "microsoft": 491,
+        "discord": 508,
+        "instagram": 501
       }
     },
     {
@@ -507,27 +659,15 @@
       "port": 3128,
       "anonymity": "unknown",
       "sites": {
-        "google": 1302,
-        "facebook": 649,
-        "twitter": 654,
-        "tiktok": 673,
-        "youtube": 648,
-        "whatsapp": 813,
-        "microsoft": 802,
-        "discord": 850,
-        "instagram": 720
-      }
-    },
-    {
-      "address": "52.195.147.51:56466",
-      "ip": "52.195.147.51",
-      "port": 56466,
-      "anonymity": "unknown",
-      "sites": {
-        "whatsapp": 641,
-        "microsoft": 643,
-        "discord": 640,
-        "instagram": 665
+        "google": 1449,
+        "facebook": 571,
+        "twitter": 744,
+        "tiktok": 864,
+        "youtube": 554,
+        "whatsapp": 603,
+        "microsoft": 516,
+        "discord": 1526,
+        "instagram": 951
       }
     },
     {
@@ -536,10 +676,13 @@
       "port": 8049,
       "anonymity": "unknown",
       "sites": {
-        "whatsapp": 214,
-        "microsoft": 217,
-        "discord": 211,
-        "instagram": 222
+        "google": 750,
+        "tiktok": 22,
+        "youtube": 15,
+        "whatsapp": 15,
+        "microsoft": 13,
+        "discord": 26,
+        "instagram": 1067
       }
     },
     {
@@ -548,11 +691,26 @@
       "port": 40066,
       "anonymity": "unknown",
       "sites": {
-        "google": 847,
-        "youtube": 2105,
-        "whatsapp": 397,
-        "microsoft": 382,
-        "instagram": 383
+        "tiktok": 2427,
+        "whatsapp": 285,
+        "microsoft": 265,
+        "discord": 285,
+        "instagram": 274
+      }
+    },
+    {
+      "address": "56.228.13.15:6102",
+      "ip": "56.228.13.15",
+      "port": 6102,
+      "anonymity": "unknown",
+      "sites": {
+        "google": 3405,
+        "tiktok": 2698,
+        "youtube": 563,
+        "whatsapp": 563,
+        "microsoft": 566,
+        "discord": 559,
+        "instagram": 563
       }
     },
     {
@@ -561,7 +719,11 @@
       "port": 3128,
       "anonymity": "unknown",
       "sites": {
-        "google": 1320
+        "twitter": 464,
+        "tiktok": 471,
+        "youtube": 581,
+        "whatsapp": 469,
+        "microsoft": 470
       }
     },
     {
@@ -570,14 +732,7 @@
       "port": 52857,
       "anonymity": "unknown",
       "sites": {
-        "google": 1302,
-        "twitter": 661,
-        "tiktok": 644,
-        "youtube": 694,
-        "whatsapp": 703,
-        "microsoft": 1000,
-        "discord": 910,
-        "instagram": 642
+        "twitter": 470
       }
     },
     {
@@ -586,10 +741,10 @@
       "port": 41679,
       "anonymity": "elite",
       "sites": {
-        "google": 3360,
-        "facebook": 8801,
-        "twitter": 4264,
-        "tiktok": 4550
+        "google": 2462,
+        "facebook": 3293,
+        "twitter": 2081,
+        "tiktok": 7154
       }
     },
     {
@@ -598,7 +753,7 @@
       "port": 25283,
       "anonymity": "unknown",
       "sites": {
-        "google": 1177
+        "google": 1445
       }
     },
     {
@@ -607,7 +762,7 @@
       "port": 4145,
       "anonymity": "unknown",
       "sites": {
-        "google": 1177
+        "google": 1453
       }
     },
     {
@@ -616,7 +771,16 @@
       "port": 4145,
       "anonymity": "unknown",
       "sites": {
-        "google": 1175
+        "google": 1441
+      }
+    },
+    {
+      "address": "67.201.58.190:4145",
+      "ip": "67.201.58.190",
+      "port": 4145,
+      "anonymity": "unknown",
+      "sites": {
+        "google": 1453
       }
     },
     {
@@ -625,7 +789,7 @@
       "port": 4145,
       "anonymity": "unknown",
       "sites": {
-        "google": 1166
+        "google": 1470
       }
     },
     {
@@ -634,7 +798,7 @@
       "port": 4145,
       "anonymity": "unknown",
       "sites": {
-        "google": 6663
+        "google": 2091
       }
     },
     {
@@ -643,7 +807,7 @@
       "port": 4145,
       "anonymity": "elite",
       "sites": {
-        "google": 2781
+        "google": 2142
       }
     },
     {
@@ -652,7 +816,7 @@
       "port": 4145,
       "anonymity": "unknown",
       "sites": {
-        "google": 1165
+        "google": 1446
       }
     },
     {
@@ -661,7 +825,7 @@
       "port": 4145,
       "anonymity": "unknown",
       "sites": {
-        "google": 1179
+        "google": 1496
       }
     },
     {
@@ -670,7 +834,7 @@
       "port": 4145,
       "anonymity": "unknown",
       "sites": {
-        "google": 1174
+        "google": 1482
       }
     },
     {
@@ -679,7 +843,7 @@
       "port": 4145,
       "anonymity": "unknown",
       "sites": {
-        "google": 1173
+        "google": 1459
       }
     },
     {
@@ -688,7 +852,7 @@
       "port": 4145,
       "anonymity": "unknown",
       "sites": {
-        "google": 1171
+        "google": 1443
       }
     },
     {
@@ -697,7 +861,7 @@
       "port": 4145,
       "anonymity": "unknown",
       "sites": {
-        "google": 1192
+        "google": 1405
       }
     },
     {
@@ -706,7 +870,7 @@
       "port": 48606,
       "anonymity": "unknown",
       "sites": {
-        "google": 1118
+        "google": 1435
       }
     },
     {
@@ -715,7 +879,7 @@
       "port": 4145,
       "anonymity": "unknown",
       "sites": {
-        "google": 1177
+        "google": 1466
       }
     },
     {
@@ -724,7 +888,7 @@
       "port": 4145,
       "anonymity": "unknown",
       "sites": {
-        "google": 1153
+        "google": 1464
       }
     },
     {
@@ -733,29 +897,61 @@
       "port": 36181,
       "anonymity": "elite",
       "sites": {
-        "google": 2941,
-        "facebook": 5005
+        "google": 2415,
+        "facebook": 3294,
+        "twitter": 2038,
+        "tiktok": 4111
+      }
+    },
+    {
+      "address": "69.87.200.101:20014",
+      "ip": "69.87.200.101",
+      "port": 20014,
+      "anonymity": "elite",
+      "sites": {
+        "google": 4970,
+        "facebook": 2264,
+        "twitter": 1954,
+        "tiktok": 14069,
+        "youtube": 10092,
+        "whatsapp": 12088
+      }
+    },
+    {
+      "address": "69.87.200.101:20183",
+      "ip": "69.87.200.101",
+      "port": 20183,
+      "anonymity": "elite",
+      "sites": {
+        "google": 12593
+      }
+    },
+    {
+      "address": "69.87.200.101:20202",
+      "ip": "69.87.200.101",
+      "port": 20202,
+      "anonymity": "elite",
+      "sites": {
+        "google": 1983
       }
     },
     {
       "address": "70.166.167.38:57728",
       "ip": "70.166.167.38",
       "port": 57728,
-      "anonymity": "anonymous",
+      "anonymity": "unknown",
       "sites": {
-        "google": 4141,
-        "facebook": 3163,
-        "twitter": 6503
+        "google": 2781
       }
     },
     {
       "address": "70.166.167.55:57745",
       "ip": "70.166.167.55",
       "port": 57745,
-      "anonymity": "anonymous",
+      "anonymity": "unknown",
       "sites": {
-        "google": 2372,
-        "facebook": 9232
+        "google": 1979,
+        "facebook": 2268
       }
     },
     {
@@ -764,19 +960,19 @@
       "port": 31034,
       "anonymity": "elite",
       "sites": {
-        "google": 3460,
-        "facebook": 11366,
-        "twitter": 3252,
-        "tiktok": 3550
+        "google": 2622,
+        "facebook": 3190,
+        "twitter": 2193,
+        "tiktok": 3416
       }
     },
     {
       "address": "72.194.42.131:4145",
       "ip": "72.194.42.131",
       "port": 4145,
-      "anonymity": "anonymous",
+      "anonymity": "unknown",
       "sites": {
-        "google": 4086
+        "google": 1916
       }
     },
     {
@@ -785,16 +981,16 @@
       "port": 4145,
       "anonymity": "unknown",
       "sites": {
-        "google": 3122
+        "google": 2199
       }
     },
     {
       "address": "72.195.34.58:4145",
       "ip": "72.195.34.58",
       "port": 4145,
-      "anonymity": "unknown",
+      "anonymity": "anonymous",
       "sites": {
-        "google": 3705
+        "google": 2192
       }
     },
     {
@@ -803,16 +999,18 @@
       "port": 4145,
       "anonymity": "anonymous",
       "sites": {
-        "google": 2910
+        "google": 2074,
+        "facebook": 5794
       }
     },
     {
       "address": "72.195.34.60:27391",
       "ip": "72.195.34.60",
       "port": 27391,
-      "anonymity": "unknown",
+      "anonymity": "anonymous",
       "sites": {
-        "google": 3742
+        "google": 2142,
+        "facebook": 3453
       }
     },
     {
@@ -821,7 +1019,7 @@
       "port": 4145,
       "anonymity": "anonymous",
       "sites": {
-        "google": 3260
+        "google": 2169
       }
     },
     {
@@ -830,26 +1028,28 @@
       "port": 4145,
       "anonymity": "unknown",
       "sites": {
-        "google": 2427,
-        "facebook": 3503
+        "google": 2197,
+        "facebook": 2490
       }
     },
     {
       "address": "72.207.33.64:4145",
       "ip": "72.207.33.64",
       "port": 4145,
-      "anonymity": "elite",
+      "anonymity": "unknown",
       "sites": {
-        "google": 3905
+        "google": 2295,
+        "facebook": 2462
       }
     },
     {
       "address": "72.207.109.5:4145",
       "ip": "72.207.109.5",
       "port": 4145,
-      "anonymity": "elite",
+      "anonymity": "anonymous",
       "sites": {
-        "google": 3406
+        "google": 2255,
+        "facebook": 2416
       }
     },
     {
@@ -858,7 +1058,7 @@
       "port": 4145,
       "anonymity": "unknown",
       "sites": {
-        "google": 4342
+        "google": 2241
       }
     },
     {
@@ -867,10 +1067,10 @@
       "port": 4145,
       "anonymity": "unknown",
       "sites": {
-        "google": 1976,
-        "facebook": 2124,
-        "twitter": 1352,
-        "tiktok": 3091
+        "google": 1607,
+        "facebook": 2072,
+        "twitter": 1518,
+        "tiktok": 5534
       }
     },
     {
@@ -879,65 +1079,50 @@
       "port": 4145,
       "anonymity": "unknown",
       "sites": {
-        "google": 1957,
-        "facebook": 2538,
-        "twitter": 1365,
-        "tiktok": 2739
+        "google": 1622,
+        "facebook": 2900,
+        "twitter": 1185,
+        "tiktok": 4343
       }
     },
     {
-      "address": "78.12.136.220:9185",
-      "ip": "78.12.136.220",
-      "port": 9185,
+      "address": "78.14.19.3:34852",
+      "ip": "78.14.19.3",
+      "port": 34852,
       "anonymity": "unknown",
       "sites": {
-        "whatsapp": 582,
-        "microsoft": 357,
-        "discord": 281,
-        "instagram": 260
+        "whatsapp": 480,
+        "microsoft": 290,
+        "discord": 338,
+        "instagram": 301
       }
     },
     {
-      "address": "82.180.146.251:10800",
-      "ip": "82.180.146.251",
-      "port": 10800,
+      "address": "91.107.179.68:10809",
+      "ip": "91.107.179.68",
+      "port": 10809,
       "anonymity": "elite",
       "sites": {
-        "google": 8422,
-        "facebook": 6589,
-        "twitter": 8722,
-        "tiktok": 7296,
-        "youtube": 6952,
-        "whatsapp": 6817,
-        "microsoft": 6624,
-        "discord": 3653,
-        "instagram": 8023
+        "google": 6235,
+        "facebook": 6501,
+        "twitter": 4955
       }
     },
     {
-      "address": "83.237.52.226:1080",
-      "ip": "83.237.52.226",
-      "port": 1080,
-      "anonymity": "unknown",
-      "sites": {
-        "google": 9903
-      }
-    },
-    {
-      "address": "95.31.115.101:9150",
-      "ip": "95.31.115.101",
-      "port": 9150,
+      "address": "91.199.137.21:10000",
+      "ip": "91.199.137.21",
+      "port": 10000,
       "anonymity": "elite",
       "sites": {
-        "google": 4361,
-        "facebook": 4624,
-        "twitter": 6579,
-        "tiktok": 5005,
-        "youtube": 4568,
-        "whatsapp": 4656,
-        "microsoft": 6444,
-        "discord": 5391,
-        "instagram": 8071
+        "google": 5508,
+        "facebook": 6366,
+        "twitter": 9801,
+        "tiktok": 6783,
+        "youtube": 10902,
+        "whatsapp": 6372,
+        "microsoft": 7536,
+        "discord": 4177,
+        "instagram": 9330
       }
     },
     {
@@ -946,11 +1131,10 @@
       "port": 9459,
       "anonymity": "unknown",
       "sites": {
-        "youtube": 1821,
-        "whatsapp": 238,
-        "microsoft": 228,
-        "discord": 269,
-        "instagram": 223
+        "whatsapp": 129,
+        "microsoft": 45,
+        "discord": 87,
+        "instagram": 39
       }
     },
     {
@@ -959,10 +1143,10 @@
       "port": 8181,
       "anonymity": "unknown",
       "sites": {
-        "whatsapp": 214,
-        "microsoft": 217,
-        "discord": 223,
-        "instagram": 224
+        "whatsapp": 17,
+        "microsoft": 12,
+        "discord": 11,
+        "instagram": 12
       }
     },
     {
@@ -971,35 +1155,27 @@
       "port": 4145,
       "anonymity": "unknown",
       "sites": {
-        "google": 3878
+        "google": 2101
       }
     },
     {
       "address": "98.178.72.21:10919",
       "ip": "98.178.72.21",
       "port": 10919,
-      "anonymity": "anonymous",
-      "sites": {
-        "google": 7596
-      }
-    },
-    {
-      "address": "98.181.137.80:4145",
-      "ip": "98.181.137.80",
-      "port": 4145,
       "anonymity": "unknown",
       "sites": {
-        "google": 3464
+        "google": 4032,
+        "facebook": 6608
       }
     },
     {
       "address": "98.188.47.150:4145",
       "ip": "98.188.47.150",
       "port": 4145,
-      "anonymity": "elite",
+      "anonymity": "anonymous",
       "sites": {
-        "google": 2464,
-        "facebook": 2905
+        "google": 2050,
+        "facebook": 2670
       }
     },
     {
@@ -1008,25 +1184,29 @@
       "port": 4145,
       "anonymity": "unknown",
       "sites": {
-        "google": 3716,
-        "facebook": 5255
+        "google": 2184,
+        "facebook": 2458
       }
     },
     {
-      "address": "101.36.104.46:10808",
-      "ip": "101.36.104.46",
-      "port": 10808,
+      "address": "103.88.234.239:40004",
+      "ip": "103.88.234.239",
+      "port": 40004,
+      "anonymity": "unknown",
+      "sites": {
+        "google": 2085,
+        "facebook": 2391
+      }
+    },
+    {
+      "address": "103.105.55.68:1080",
+      "ip": "103.105.55.68",
+      "port": 1080,
       "anonymity": "anonymous",
       "sites": {
-        "google": 2299,
-        "facebook": 4813,
-        "twitter": 3781,
-        "tiktok": 2970,
-        "youtube": 3122,
-        "whatsapp": 5044,
-        "microsoft": 4911,
-        "discord": 6240,
-        "instagram": 11355
+        "google": 7258,
+        "facebook": 9184,
+        "twitter": 7784
       }
     },
     {
@@ -1035,19 +1215,123 @@
       "port": 5555,
       "anonymity": "elite",
       "sites": {
-        "google": 2473,
-        "facebook": 3031,
-        "twitter": 2892,
-        "tiktok": 2803
+        "google": 3788,
+        "facebook": 4551,
+        "twitter": 3854,
+        "tiktok": 4112,
+        "youtube": 3421,
+        "whatsapp": 5140,
+        "microsoft": 3970,
+        "discord": 2095,
+        "instagram": 5073
       }
     },
     {
-      "address": "107.152.98.5:4145",
-      "ip": "107.152.98.5",
-      "port": 4145,
+      "address": "104.222.242.132:20025",
+      "ip": "104.222.242.132",
+      "port": 20025,
+      "anonymity": "elite",
+      "sites": {
+        "google": 7491
+      }
+    },
+    {
+      "address": "104.222.245.104:20014",
+      "ip": "104.222.245.104",
+      "port": 20014,
+      "anonymity": "elite",
+      "sites": {
+        "google": 6366
+      }
+    },
+    {
+      "address": "104.222.245.104:20025",
+      "ip": "104.222.245.104",
+      "port": 20025,
+      "anonymity": "elite",
+      "sites": {
+        "google": 10887,
+        "facebook": 9228
+      }
+    },
+    {
+      "address": "104.222.245.104:20036",
+      "ip": "104.222.245.104",
+      "port": 20036,
+      "anonymity": "elite",
+      "sites": {
+        "google": 7394,
+        "facebook": 6276,
+        "twitter": 6028
+      }
+    },
+    {
+      "address": "104.222.245.104:20106",
+      "ip": "104.222.245.104",
+      "port": 20106,
+      "anonymity": "elite",
+      "sites": {
+        "google": 5406,
+        "facebook": 1091
+      }
+    },
+    {
+      "address": "104.222.245.104:20118",
+      "ip": "104.222.245.104",
+      "port": 20118,
+      "anonymity": "elite",
+      "sites": {
+        "google": 4899
+      }
+    },
+    {
+      "address": "104.222.245.104:20119",
+      "ip": "104.222.245.104",
+      "port": 20119,
+      "anonymity": "anonymous",
+      "sites": {
+        "google": 9954
+      }
+    },
+    {
+      "address": "104.222.245.104:20147",
+      "ip": "104.222.245.104",
+      "port": 20147,
+      "anonymity": "elite",
+      "sites": {
+        "google": 2831,
+        "facebook": 6508,
+        "twitter": 1965
+      }
+    },
+    {
+      "address": "104.222.245.104:20167",
+      "ip": "104.222.245.104",
+      "port": 20167,
+      "anonymity": "elite",
+      "sites": {
+        "google": 5883,
+        "facebook": 7318,
+        "twitter": 12007,
+        "tiktok": 8282
+      }
+    },
+    {
+      "address": "104.222.245.104:20183",
+      "ip": "104.222.245.104",
+      "port": 20183,
+      "anonymity": "elite",
+      "sites": {
+        "google": 7486
+      }
+    },
+    {
+      "address": "107.174.30.92:1080",
+      "ip": "107.174.30.92",
+      "port": 1080,
       "anonymity": "unknown",
       "sites": {
-        "google": 969
+        "google": 2488
       }
     },
     {
@@ -1056,37 +1340,20 @@
       "port": 15116,
       "anonymity": "unknown",
       "sites": {
-        "whatsapp": 1147,
-        "microsoft": 1075,
-        "discord": 1110,
-        "instagram": 1120
+        "youtube": 1195,
+        "whatsapp": 1162,
+        "microsoft": 1179,
+        "discord": 1180,
+        "instagram": 1233
       }
     },
     {
-      "address": "111.119.162.248:10921",
-      "ip": "111.119.162.248",
-      "port": 10921,
+      "address": "118.70.151.55:1080",
+      "ip": "118.70.151.55",
+      "port": 1080,
       "anonymity": "unknown",
       "sites": {
-        "google": 6490
-      }
-    },
-    {
-      "address": "111.119.162.248:10969",
-      "ip": "111.119.162.248",
-      "port": 10969,
-      "anonymity": "elite",
-      "sites": {
-        "google": 5703
-      }
-    },
-    {
-      "address": "115.127.69.169:12332",
-      "ip": "115.127.69.169",
-      "port": 12332,
-      "anonymity": "elite",
-      "sites": {
-        "google": 9956
+        "google": 3525
       }
     },
     {
@@ -1095,59 +1362,77 @@
       "port": 1080,
       "anonymity": "unknown",
       "sites": {
-        "google": 2276
+        "google": 2905
+      }
+    },
+    {
+      "address": "134.209.29.120:1080",
+      "ip": "134.209.29.120",
+      "port": 1080,
+      "anonymity": "unknown",
+      "sites": {
+        "google": 7488
       }
     },
     {
       "address": "137.74.12.203:1080",
       "ip": "137.74.12.203",
       "port": 1080,
-      "anonymity": "elite",
+      "anonymity": "anonymous",
       "sites": {
-        "google": 1786,
-        "facebook": 2470,
-        "twitter": 1735,
-        "tiktok": 2039,
-        "youtube": 1623,
-        "whatsapp": 2077,
-        "microsoft": 1645,
-        "discord": 840,
-        "instagram": 1914
+        "google": 6070,
+        "facebook": 6562,
+        "twitter": 6856,
+        "tiktok": 6518,
+        "youtube": 6700,
+        "whatsapp": 7226,
+        "microsoft": 6900,
+        "discord": 4556,
+        "instagram": 7067
       }
     },
     {
       "address": "138.68.60.8:1080",
       "ip": "138.68.60.8",
       "port": 1080,
+      "anonymity": "elite",
+      "sites": {
+        "google": 10370
+      }
+    },
+    {
+      "address": "139.59.1.14:1080",
+      "ip": "139.59.1.14",
+      "port": 1080,
       "anonymity": "unknown",
       "sites": {
-        "google": 575
+        "google": 6542
+      }
+    },
+    {
+      "address": "139.162.78.109:1080",
+      "ip": "139.162.78.109",
+      "port": 1080,
+      "anonymity": "unknown",
+      "sites": {
+        "google": 9439
       }
     },
     {
       "address": "160.251.176.185:1080",
       "ip": "160.251.176.185",
       "port": 1080,
-      "anonymity": "elite",
+      "anonymity": "anonymous",
       "sites": {
-        "google": 8398,
-        "facebook": 8872,
-        "twitter": 12221,
-        "tiktok": 8876,
-        "youtube": 4655,
-        "whatsapp": 10877,
-        "microsoft": 7044,
-        "discord": 6177,
-        "instagram": 6975
-      }
-    },
-    {
-      "address": "168.110.58.62:8118",
-      "ip": "168.110.58.62",
-      "port": 8118,
-      "anonymity": "elite",
-      "sites": {
-        "google": 3120
+        "google": 4051,
+        "facebook": 9387,
+        "twitter": 4657,
+        "tiktok": 6874,
+        "youtube": 5782,
+        "whatsapp": 5630,
+        "microsoft": 5807,
+        "discord": 3494,
+        "instagram": 7015
       }
     },
     {
@@ -1156,25 +1441,24 @@
       "port": 1080,
       "anonymity": "elite",
       "sites": {
-        "google": 8028,
-        "facebook": 11466,
-        "twitter": 11541
+        "google": 2871,
+        "facebook": 2795,
+        "twitter": 2276,
+        "tiktok": 2637,
+        "youtube": 2475,
+        "whatsapp": 2395,
+        "microsoft": 2118,
+        "discord": 1211,
+        "instagram": 2588
       }
     },
     {
-      "address": "176.9.107.170:1083",
-      "ip": "176.9.107.170",
-      "port": 1083,
-      "anonymity": "anonymous",
+      "address": "175.107.30.110:1080",
+      "ip": "175.107.30.110",
+      "port": 1080,
+      "anonymity": "unknown",
       "sites": {
-        "google": 1734,
-        "facebook": 2400,
-        "twitter": 1931,
-        "tiktok": 2025,
-        "youtube": 2299,
-        "whatsapp": 3243,
-        "microsoft": 1522,
-        "instagram": 2402
+        "google": 6994
       }
     },
     {
@@ -1183,49 +1467,18 @@
       "port": 1080,
       "anonymity": "elite",
       "sites": {
-        "google": 10261,
-        "facebook": 6413,
-        "twitter": 10547,
-        "tiktok": 3846,
-        "youtube": 9433,
-        "whatsapp": 9920,
-        "microsoft": 8081,
-        "discord": 3918
+        "google": 11059,
+        "facebook": 8486,
+        "twitter": 9753
       }
     },
     {
-      "address": "177.26.117.41:1080",
-      "ip": "177.26.117.41",
+      "address": "177.99.218.187:1080",
+      "ip": "177.99.218.187",
       "port": 1080,
       "anonymity": "elite",
       "sites": {
-        "google": 7888
-      }
-    },
-    {
-      "address": "177.26.121.27:1080",
-      "ip": "177.26.121.27",
-      "port": 1080,
-      "anonymity": "unknown",
-      "sites": {
-        "google": 3652
-      }
-    },
-    {
-      "address": "183.106.215.208:1080",
-      "ip": "183.106.215.208",
-      "port": 1080,
-      "anonymity": "elite",
-      "sites": {
-        "google": 3436,
-        "facebook": 3236,
-        "twitter": 2095,
-        "tiktok": 2096,
-        "youtube": 2466,
-        "whatsapp": 3001,
-        "microsoft": 1688,
-        "discord": 6086,
-        "instagram": 3786
+        "google": 6088
       }
     },
     {
@@ -1234,7 +1487,8 @@
       "port": 4145,
       "anonymity": "unknown",
       "sites": {
-        "google": 1783
+        "google": 1624,
+        "facebook": 1805
       }
     },
     {
@@ -1243,7 +1497,8 @@
       "port": 4145,
       "anonymity": "unknown",
       "sites": {
-        "google": 1876
+        "google": 1873,
+        "facebook": 1786
       }
     },
     {
@@ -1252,7 +1507,7 @@
       "port": 4145,
       "anonymity": "unknown",
       "sites": {
-        "google": 1782
+        "google": 2122
       }
     },
     {
@@ -1261,25 +1516,34 @@
       "port": 11288,
       "anonymity": "unknown",
       "sites": {
-        "google": 1854
+        "google": 2118
       }
     },
     {
       "address": "184.178.172.3:4145",
       "ip": "184.178.172.3",
       "port": 4145,
-      "anonymity": "unknown",
+      "anonymity": "elite",
       "sites": {
-        "google": 2517
+        "google": 2073
       }
     },
     {
       "address": "184.178.172.5:15303",
       "ip": "184.178.172.5",
       "port": 15303,
+      "anonymity": "anonymous",
+      "sites": {
+        "google": 2088
+      }
+    },
+    {
+      "address": "184.178.172.11:4145",
+      "ip": "184.178.172.11",
+      "port": 4145,
       "anonymity": "unknown",
       "sites": {
-        "google": 2371
+        "google": 2155
       }
     },
     {
@@ -1288,7 +1552,7 @@
       "port": 15311,
       "anonymity": "unknown",
       "sites": {
-        "google": 3520
+        "google": 2199
       }
     },
     {
@@ -1297,28 +1561,43 @@
       "port": 4145,
       "anonymity": "unknown",
       "sites": {
-        "google": 5373
+        "google": 2065
+      }
+    },
+    {
+      "address": "184.178.172.17:4145",
+      "ip": "184.178.172.17",
+      "port": 4145,
+      "anonymity": "unknown",
+      "sites": {
+        "google": 2101
+      }
+    },
+    {
+      "address": "184.178.172.18:15280",
+      "ip": "184.178.172.18",
+      "port": 15280,
+      "anonymity": "elite",
+      "sites": {
+        "google": 2877
       }
     },
     {
       "address": "184.178.172.23:4145",
       "ip": "184.178.172.23",
       "port": 4145,
-      "anonymity": "unknown",
+      "anonymity": "anonymous",
       "sites": {
-        "google": 3058
+        "google": 2010
       }
     },
     {
       "address": "184.178.172.25:15291",
       "ip": "184.178.172.25",
       "port": 15291,
-      "anonymity": "elite",
+      "anonymity": "unknown",
       "sites": {
-        "google": 3884,
-        "facebook": 10005,
-        "twitter": 8231,
-        "tiktok": 6976
+        "google": 2164
       }
     },
     {
@@ -1327,25 +1606,16 @@
       "port": 4145,
       "anonymity": "unknown",
       "sites": {
-        "google": 2326
+        "google": 2070
       }
     },
     {
-      "address": "184.178.172.28:15294",
-      "ip": "184.178.172.28",
-      "port": 15294,
-      "anonymity": "unknown",
-      "sites": {
-        "google": 3085
-      }
-    },
-    {
-      "address": "184.181.217.194:4145",
-      "ip": "184.181.217.194",
+      "address": "184.181.178.33:4145",
+      "ip": "184.181.178.33",
       "port": 4145,
-      "anonymity": "anonymous",
+      "anonymity": "elite",
       "sites": {
-        "google": 2117
+        "google": 10498
       }
     },
     {
@@ -1354,7 +1624,7 @@
       "port": 4145,
       "anonymity": "unknown",
       "sites": {
-        "google": 2778
+        "google": 2350
       }
     },
     {
@@ -1363,7 +1633,7 @@
       "port": 4145,
       "anonymity": "unknown",
       "sites": {
-        "google": 2684
+        "google": 2098
       }
     },
     {
@@ -1372,16 +1642,16 @@
       "port": 4145,
       "anonymity": "unknown",
       "sites": {
-        "google": 2669
+        "google": 2182
       }
     },
     {
       "address": "184.181.217.213:4145",
       "ip": "184.181.217.213",
       "port": 4145,
-      "anonymity": "elite",
+      "anonymity": "unknown",
       "sites": {
-        "google": 6038
+        "google": 2112
       }
     },
     {
@@ -1390,18 +1660,7 @@
       "port": 4145,
       "anonymity": "elite",
       "sites": {
-        "google": 5783
-      }
-    },
-    {
-      "address": "184.182.240.211:4145",
-      "ip": "184.182.240.211",
-      "port": 4145,
-      "anonymity": "elite",
-      "sites": {
-        "google": 4380,
-        "facebook": 13216,
-        "twitter": 4332
+        "google": 10614
       }
     },
     {
@@ -1410,27 +1669,16 @@
       "port": 4145,
       "anonymity": "elite",
       "sites": {
-        "google": 3196,
-        "facebook": 9269,
-        "twitter": 5249
-      }
-    },
-    {
-      "address": "185.181.111.160:1080",
-      "ip": "185.181.111.160",
-      "port": 1080,
-      "anonymity": "anonymous",
-      "sites": {
-        "google": 7052
+        "google": 6055
       }
     },
     {
       "address": "192.82.55.118:1080",
       "ip": "192.82.55.118",
       "port": 1080,
-      "anonymity": "unknown",
+      "anonymity": "elite",
       "sites": {
-        "google": 6837
+        "google": 4437
       }
     },
     {
@@ -1439,29 +1687,7 @@
       "port": 4145,
       "anonymity": "unknown",
       "sites": {
-        "google": 1559
-      }
-    },
-    {
-      "address": "192.255.239.135:1080",
-      "ip": "192.255.239.135",
-      "port": 1080,
-      "anonymity": "elite",
-      "sites": {
-        "google": 4073,
-        "facebook": 2476
-      }
-    },
-    {
-      "address": "195.201.246.53:1083",
-      "ip": "195.201.246.53",
-      "port": 1083,
-      "anonymity": "elite",
-      "sites": {
-        "facebook": 3774,
-        "whatsapp": 3738,
-        "microsoft": 2949,
-        "discord": 1391
+        "google": 1452
       }
     },
     {
@@ -1470,7 +1696,7 @@
       "port": 1080,
       "anonymity": "unknown",
       "sites": {
-        "google": 638
+        "google": 11930
       }
     },
     {
@@ -1479,65 +1705,54 @@
       "port": 4145,
       "anonymity": "unknown",
       "sites": {
-        "google": 1672,
-        "facebook": 1983,
-        "twitter": 2142
+        "google": 1527,
+        "facebook": 1927,
+        "twitter": 1271,
+        "tiktok": 2032
       }
     },
     {
       "address": "199.66.182.243:4145",
       "ip": "199.66.182.243",
       "port": 4145,
-      "anonymity": "anonymous",
+      "anonymity": "elite",
       "sites": {
-        "google": 1601,
-        "facebook": 2220,
-        "twitter": 1462,
-        "tiktok": 2410
+        "google": 1761,
+        "facebook": 1932,
+        "twitter": 1208,
+        "tiktok": 5640
       }
     },
     {
       "address": "199.66.183.226:4145",
       "ip": "199.66.183.226",
       "port": 4145,
-      "anonymity": "elite",
+      "anonymity": "anonymous",
       "sites": {
-        "google": 1574,
-        "facebook": 2559,
-        "twitter": 1436
+        "google": 1814,
+        "facebook": 1873,
+        "twitter": 1265
       }
     },
     {
       "address": "199.66.183.251:4145",
       "ip": "199.66.183.251",
       "port": 4145,
-      "anonymity": "elite",
+      "anonymity": "anonymous",
       "sites": {
-        "google": 1696,
-        "facebook": 3114,
-        "twitter": 1426,
-        "tiktok": 5972
-      }
-    },
-    {
-      "address": "208.102.51.6:58208",
-      "ip": "208.102.51.6",
-      "port": 58208,
-      "anonymity": "elite",
-      "sites": {
-        "google": 4075,
-        "facebook": 4462,
-        "twitter": 4914,
-        "tiktok": 3854
+        "google": 1587,
+        "facebook": 1899,
+        "twitter": 1245,
+        "tiktok": 4521
       }
     },
     {
       "address": "209.97.150.167:1080",
       "ip": "209.97.150.167",
       "port": 1080,
-      "anonymity": "unknown",
+      "anonymity": "elite",
       "sites": {
-        "google": 655
+        "google": 10433
       }
     },
     {
@@ -1546,21 +1761,20 @@
       "port": 4145,
       "anonymity": "elite",
       "sites": {
-        "google": 4222,
-        "facebook": 3622,
-        "twitter": 2756,
-        "tiktok": 3820
+        "google": 2968,
+        "facebook": 2908,
+        "twitter": 2734,
+        "tiktok": 4692
       }
     },
     {
       "address": "216.105.128.144:4145",
       "ip": "216.105.128.144",
       "port": 4145,
-      "anonymity": "anonymous",
+      "anonymity": "unknown",
       "sites": {
-        "google": 1634,
-        "facebook": 2235,
-        "twitter": 1449
+        "google": 1467,
+        "facebook": 1927
       }
     },
     {
@@ -1569,29 +1783,19 @@
       "port": 4145,
       "anonymity": "elite",
       "sites": {
-        "google": 1667
+        "google": 1404,
+        "facebook": 1794,
+        "twitter": 5296
       }
     },
     {
       "address": "216.105.143.146:4145",
       "ip": "216.105.143.146",
       "port": 4145,
-      "anonymity": "anonymous",
+      "anonymity": "unknown",
       "sites": {
-        "google": 1567,
-        "facebook": 2330,
-        "twitter": 1431
-      }
-    },
-    {
-      "address": "219.79.192.18:5001",
-      "ip": "219.79.192.18",
-      "port": 5001,
-      "anonymity": "elite",
-      "sites": {
-        "google": 9383,
-        "facebook": 11781,
-        "twitter": 11566
+        "google": 1410,
+        "facebook": 1911
       }
     }
   ]
